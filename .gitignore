@@ -13,12 +13,30 @@ target/
 .springBeans
 .sts4-cache
 
+target/
+dependency-reduced-pom.xml
+
 ### IntelliJ IDEA ###
 .idea
 *.iws
 *.iml
 *.ipr
 
+.gradle/
+build/
+.classpath
+.project
+.settings/
+Thumbs.db
+desktop.ini
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.dump
+*.bak
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
